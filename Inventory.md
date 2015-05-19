@@ -50,6 +50,8 @@ ddr-PARTNER/
 
 Note: A volume file may not list all the collections on the volume!  If a volume contains collections from multiple partners, it will be necessary to read multiple volume files from different partners to see what is on a specific volume.
 
+Note: I don't think there is a way to recreate the history of a particular instance of a collection on a particular volume.  We'll just have to start each `*.log` file with a notice that collections were present on Volume X when the logfile was created.
+
 ### Collection instance
 Each collection record in a `{volume}.json` file contains
 - collection ID
@@ -104,3 +106,6 @@ Each collection record in a `{volume}.json` file contains
         }
     ]
 }```
+
+### scripts
+
