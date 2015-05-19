@@ -1,5 +1,13 @@
 # Inventory
 
+< geoff.froh at densho.org > 2015-01-08
+
+> [T]he purpose of the Inventory is to provide the definitive, ground-truth registry for what Collection repos should exist (and which should not)...
+
+> The first part of the solution is the combination of partner repos and the "master" ddr repo that you've already deployed. This gives us a beachhead for establishing ground truth. Just as the models and controlled vocabs are now encapsulated in the ddr repo, we can place the Inventory or Collection registry in the partner repos. And, of course, a corresponding registry of partners in the overall ddr repo. This allows a future archivist to bootstrap up the complete picture of what should be found in the Repository. 
+
+> While the Store documents perform useful functions (i.e., tracking the physical location of the annexes), they do not provide a registry of collections that should exist. There should be a single text document in each partner repo that contains a list of all of the collection repos that should exist. This ensures a simple single-point where collections are registered, and a clear, human-readable artifact that is not dependent on any specific technology (other than text!).
+
 Distributed database consisting of `ddr` repo and Volume files contained within `ddr-PARTNER` repos.
 
 The master inventory is created by parsing these files.  In this way they are analogous to `*.journal` files used by `ledger-cli`.
