@@ -60,7 +60,7 @@ Each collection record in a `{volume}.json` file contains
 - local annex keys, size
 - known annex keys, size
 
-### HDD volume
+### HDD volume `{UUID}.json`
 ```{
     "repo": "ddr"
     "org": "testing",
@@ -83,7 +83,7 @@ Each collection record in a `{volume}.json` file contains
     ]
 }```
 
-### USB volume
+### USB volume `{UUID}.json`
 ```{
     "repo": "ddr"
     "org": "testing",
@@ -107,5 +107,12 @@ Each collection record in a `{volume}.json` file contains
     ]
 }```
 
-### scripts
-
+### `SAMPLE-UUID.log`
+```
+2015-05-19T14:07-0800 gjost Created logfile.
+2015-05-19T14:07-0800 gjost exists ddr-test-123
+2015-05-19T14:07-0800 gjost exists ddr-test-246
+2015-05-19T14:07-0800 gjost cloned ddr-test-247
+2015-05-19T14:07-0800 gjost created ddr-test-248
+2015-05-19T14:07-0800 gjost deleted ddr-test-248
+```
